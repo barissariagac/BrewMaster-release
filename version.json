@@ -1,0 +1,22 @@
+{
+  "appName": "BrewMaster SCA Pro",
+  "packageId": "com.brewmaster.scapro",
+  "version": "0.3.1",
+  "versionCode": 21,
+  "buildNumber": 21,
+  "commitSha": "575f562",
+  "builtAt": "2026-11-27T10:32:08.721Z",
+  "repo": "barissariagac/BrewMaster-release",
+  "branch": "main",
+  "apkFileName": "brewmaster-v0.3.1.apk",
+  "latestApkName": "brewmaster-latest.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/barissariagac/BrewMaster-release/main/builds/brewmaster-latest.apk",
+  "versionedDownloadUrl": "https://raw.githubusercontent.com/barissariagac/BrewMaster-release/main/builds/brewmaster-v0.3.1.apk",
+  "apkDownloadUrl": "https://raw.githubusercontent.com/barissariagac/BrewMaster-release/main/builds/brewmaster-latest.apk",
+  "buildsFolderUrl": "https://github.com/barissariagac/BrewMaster-release/tree/main/builds",
+  "releasesUrl": "https://github.com/barissariagac/BrewMaster-release/releases",
+  "notes": "brewmaster-sca-pro v0.3.1 — SCA & UC Davis RSM kalibrasyon motoru, 4. adımda mikron (µm) gösterimi, '4 Demleme' uzun basma ile ekipman/reçete gerekçe penceresi ve sadeleştirilmiş ikon-odaklı alt menü.",
+  "apkSizeBytes": 18880931,
+  "apkSha256": "08378aa1e5e56ac9c65054e9b8af1c97a1382a52c4504105af0f7f19a41e5eb0",
+  "apkBuildType": "debug"
+}
